@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.0.0",
+    "version":  "1.0.0.0",
     "url":  "https://github.com/pectnamsin-star/ChuchiProject/releases/latest/download/ChuchiProject.exe",
-    "sha256":  "050917da968f8279562ec6f1d3e1aa9aa33580d1d8ca7bbe759dec4b815dc1b7",
-    "notes":  "v1.5: ปิด Sticky/Filter/Toggle Keys + เช็ก Hz จอภาพอัตโนมัติ + ปุ่มเทสต์ Ping และ Jitter"
+    "sha256":  "f1fe4ac451b300b7da0665efc1c22248f0b23bb73ed9ea12eb6dce99cde509a2",
+    "notes":  "v1: Unpark CPU 100%, ปิด Delivery Optimization P2P, ปิด USB Selective Suspend และไอคอนรีเฟรชวาดใหม่"
 }
