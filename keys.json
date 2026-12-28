@@ -1,11 +1,11 @@
 {
-    "updated":  "2026-12-28T10:25:42.9312980Z",
-    "keys":  [
-                 {
-                     "id":  "130e10a7d3",
-                     "hash":  "d58ae901098e5dd3a2aaac5c4598440351327c1bbd336a6d2cc07bfea06ecd66",
-                     "active":  true,
-                     "expires":  null
-                 }
-             ]
+  "updatedAt": "2026-12-28T14:29:18.2844893Z",
+  "keys": [
+    {
+      "id": "k_68987ca778",
+      "hash": "d68c82b0263d05e41fade75831a8c49a455dcf9038c4cec70d67e900c6b56e4f",
+      "active": true,
+      "expiresAt": ""
+    }
+  ]
 }
