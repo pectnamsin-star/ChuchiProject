@@ -1,6 +1,6 @@
 {
-    "version":  "1.7.0.0",
+    "version":  "1.8.0.0",
     "url":  "https://github.com/pectnamsin-star/ChuchiProject/releases/latest/download/ChuchiProject.exe",
-    "sha256":  "cb33e028f02b308ec7ebbd743f85e453e006b2b876ca5b10479fe89329ab6c45",
-    "notes":  "Black v1 (1.7.0.0): ดีไซน์ใหม่ Multi-Page 5 หน้าต่าง + อนิเมชั่นสลับหน้า และ แถบซ้ายเลื่อนสมูท + กดรันแยกทีละหมวดหมู่ได้!"
+    "sha256":  "ce121a3a8a0af1d5c6a3b736734b73014decb6e676a0db3755a204ce2b73b863",
+    "notes":  "Blue v1 (1.8.0.0): ธีมสีฟ้าสบายตา + เรนเดอร์จริง 120 FPS ลื่นพิเศษ + โลโก้ดำ-ฟ้าไอซ์บลูใหม่"
 }
