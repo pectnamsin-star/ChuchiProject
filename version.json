@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.0.0",
+    "version":  "2.0.0.0",
     "url":  "https://github.com/pectnamsin-star/ChuchiProject/releases/latest/download/ChuchiProject.exe",
-    "sha256":  "8abf5860fad0db1836e5c14cea9910f46356e7843d4c55ad374fca0b527f5efc",
-    "notes":  "Blue v1 (1.9.0.0): Single-Canvas 240 FPS Engine ใหม่หมด! สลับหมวดหมู่แบบ Cross-Fade ลื่น 240Hz ไม่มีกระตุก + การ์ดกระจกโปร่งแสง"
+    "sha256":  "bbe84ddc145293fa72fa12e4b9435e19ea38893441bfce33a5734b6ba5a348cd",
+    "notes":  "Blue v1 (2.0.0.0): เพิ่มระบบใส่คีย์ 7 หลัก (XXX-XXXX) เชื่อมเว็บแอดมินออนไลน์ + ปรับจังหวะสลับหน้าให้นุ่มช้าละมุนขึ้น (240 FPS)"
 }
