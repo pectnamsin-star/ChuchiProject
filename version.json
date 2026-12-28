@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.0.0",
+    "version":  "1.6.1.0",
     "url":  "https://github.com/pectnamsin-star/ChuchiProject/releases/latest/download/ChuchiProject.exe",
-    "sha256":  "ac9e922157abe02b2c7e0c1636b1552978ce44fd8e08bc37e84a409952f1f65e",
-    "notes":  "Black v1: Unpark CPU 100%, ปิด Delivery Optimization P2P, ปิด USB Selective Suspend และไอคอนรีเฟรชวาดใหม่"
+    "sha256":  "12ccb8461895517c268d314365275f15ed2a6ab510ca15578bc85835b9783efb",
+    "notes":  "Black v1 (1.6.1.0): แยกครบ 8 การ์ดชัดเจน + กราฟิก FiveM (Fullscreen) + ปุ่มตั้งค่าการ์ดจอ + เทสต์ Ping + เช็ก Hz + Unpark CPU + ปิด P2P Update"
 }
