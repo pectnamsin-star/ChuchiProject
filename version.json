@@ -1,6 +1,6 @@
 {
-    "version":  "1.8.0.0",
+    "version":  "1.9.0.0",
     "url":  "https://github.com/pectnamsin-star/ChuchiProject/releases/latest/download/ChuchiProject.exe",
-    "sha256":  "ce121a3a8a0af1d5c6a3b736734b73014decb6e676a0db3755a204ce2b73b863",
-    "notes":  "Blue v1 (1.8.0.0): ธีมสีฟ้าสบายตา + เรนเดอร์จริง 120 FPS ลื่นพิเศษ + โลโก้ดำ-ฟ้าไอซ์บลูใหม่"
+    "sha256":  "8abf5860fad0db1836e5c14cea9910f46356e7843d4c55ad374fca0b527f5efc",
+    "notes":  "Blue v1 (1.9.0.0): Single-Canvas 240 FPS Engine ใหม่หมด! สลับหมวดหมู่แบบ Cross-Fade ลื่น 240Hz ไม่มีกระตุก + การ์ดกระจกโปร่งแสง"
 }
